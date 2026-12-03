@@ -54,9 +54,3 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=mongodb" height="60" alt="mongodb logo" />
 </div>
-
-<h3 align="left">📊 My Stats</h3>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=antidv&theme=dracula&border_radius=5" height="150" alt="streak graph" />
-</div>
